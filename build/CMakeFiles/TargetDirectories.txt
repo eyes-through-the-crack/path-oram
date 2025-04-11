@@ -1,4 +1,0 @@
-/Users/ETTC/Projects/oram/build/CMakeFiles/client.dir
-/Users/ETTC/Projects/oram/build/CMakeFiles/server.dir
-/Users/ETTC/Projects/oram/build/CMakeFiles/edit_cache.dir
-/Users/ETTC/Projects/oram/build/CMakeFiles/rebuild_cache.dir
